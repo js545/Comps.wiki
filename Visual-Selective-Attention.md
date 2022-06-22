@@ -18,20 +18,8 @@ Theta Synchronization Right insula:
 * Sensitive to salient events
 * Part of "salience network" with ACC
 
-Alpha Paired Insula: 
-* See above
-
-Alpha Paired cingulate: 
-* Which part of the cingulate?
-
-Alpha paired temporal gyrus:
+Alpha Paired PCC: 
 * ?
-
-Alpha paired lingual gyrus:
-* Associated with processing vision
-
-Theta paired caudate:
-* 
 
 
 
