@@ -7,11 +7,11 @@ Alpha Desynchronization Cuneus: bulk of the primary visual cortex
 * Commonly featured in attention networks
 * Posterior alpha oscillatory activity is thought to support inhibition of irrelevant or distracting visual information
 
-Theta Synchronization Bilateral FEF:
+Theta Synchronization FEF:
 * FEF plays central role in control of spatial selective attention 
 
-Theta Synchronization Left SMA: 
-* Related to movement?
+Theta Synchronization Right dlPFC: 
+* ?
 
 Theta Synchronization Right insula: 
 * Implicated in high-level cognitive control and attentional processes
